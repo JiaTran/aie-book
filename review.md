@@ -1,3 +1,0 @@
-<script>alert(1)</script>
-<img src=x onerror=alert(1)>
-<iframe src=javascript:alert(1)>
