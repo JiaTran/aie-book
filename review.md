@@ -1,1 +1,2 @@
 - Quy tắc gốc
+- tao pr 130
