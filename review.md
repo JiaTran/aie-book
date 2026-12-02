@@ -1,1 +1,2 @@
 - Quy tắc gốc
+- lần 1
