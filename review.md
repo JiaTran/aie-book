@@ -1,1 +1,2 @@
 - Quy tắc gốc
+- Quy tắc thêm
