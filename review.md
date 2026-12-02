@@ -1,1 +1,3 @@
 - Quy tắc gốc
+- lần 1
+- lần 2
